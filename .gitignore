@@ -1,2 +1,3 @@
 ./.venv
 ./server/src/__pycache__
+./server/config/config.cfg
