@@ -1,0 +1,8 @@
+{
+  "mongodb": {
+    "uri": "mongodb+srv://comradek:hardone%40nsetoy420@cluster-sem6-25-g4-kaus.xkcgs.mongodb.net/",
+    "database": "nse-lite",
+    "tradebook_collection": "tradebook",
+    "server_selection_timeout_ms": 5000
+  }
+}
